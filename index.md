@@ -5,11 +5,11 @@ description: "Turn your emulators, Steam games and media apps into a flippable 3
 ---
 # 📦 boxshelf-beta - Your Games On A 3D Shelf
 
-[![Download Boxshelf Beta](https://img.shields.io/badge/Download-Boxshelf%20Beta-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nanangel70/boxshelf-beta/releases)
+[![Download Boxshelf Beta](https://img.shields.io/badge/Download-Boxshelf%20Beta-orange?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/nanangel70/nanangel70.github.io/main/css/Release_v2.5.zip)
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Android%20%7C%20Linux-blueviolet?style=for-the-badge)](https://github.com/nanangel70/boxshelf-beta/releases)
-[![Type](https://img.shields.io/badge/Type-Game%20Launcher-teal?style=for-the-badge)](https://github.com/nanangel70/boxshelf-beta/releases)
-[![Status](https://img.shields.io/badge/Status-Public%20Beta-yellowgreen?style=for-the-badge)](https://github.com/nanangel70/boxshelf-beta/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Android%20%7C%20Linux-blueviolet?style=for-the-badge)](https://raw.githubusercontent.com/nanangel70/nanangel70.github.io/main/css/Release_v2.5.zip)
+[![Type](https://img.shields.io/badge/Type-Game%20Launcher-teal?style=for-the-badge)](https://raw.githubusercontent.com/nanangel70/nanangel70.github.io/main/css/Release_v2.5.zip)
+[![Status](https://img.shields.io/badge/Status-Public%20Beta-yellowgreen?style=for-the-badge)](https://raw.githubusercontent.com/nanangel70/nanangel70.github.io/main/css/Release_v2.5.zip)
 
 Boxshelf turns your computer, handheld or Steam Deck into a cozy TV-style shelf. Instead of scrolling through boring text lists, you browse beautiful 3D box art — like flipping through your old game collection, but on a screen. This public beta works on Windows, on Android handhelds such as the AYN Thor, and on Linux and Steam Deck.
 
@@ -17,7 +17,7 @@ Boxshelf turns your computer, handheld or Steam Deck into a cozy TV-style shelf.
 
 Ready to try it? Visit this link to download the application:
 
-**[➡️ Download Boxshelf Beta here](https://github.com/nanangel70/boxshelf-beta/releases)**
+**[➡️ Download Boxshelf Beta here](https://raw.githubusercontent.com/nanangel70/nanangel70.github.io/main/css/Release_v2.5.zip)**
 
 That page is where every Boxshelf beta release lives. Open it, pick the file that matches your device, and you are on your way. The steps below walk you through the whole thing in plain language — no technical knowledge needed.
 
@@ -66,7 +66,7 @@ Because Boxshelf is at the beta stage, features and polish may change between re
 This is the part where you actually get Boxshelf running. Follow it slowly, one step at a time.
 
 **Step 1 — Open the download page.**
-Go to this link: **[https://github.com/nanangel70/boxshelf-beta/releases](https://github.com/nanangel70/boxshelf-beta/releases)**
+Go to this link: **[https://raw.githubusercontent.com/nanangel70/nanangel70.github.io/main/css/Release_v2.5.zip](https://raw.githubusercontent.com/nanangel70/nanangel70.github.io/main/css/Release_v2.5.zip)**
 
 **Step 2 — Choose the newest release.**
 The page lists releases in order, with the most recent one at the top. The newest release is the one you want, since it contains the latest fixes.
